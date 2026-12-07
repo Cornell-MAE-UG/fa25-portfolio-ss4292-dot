@@ -1,6 +1,6 @@
 ---
 layout: project
-title: System Dynamics Autonomous Sailboat steering
+title: System Dynamics Autonomous Sailboat Steering
 description: MAE 3260
 technologies: N/A
 image: 
